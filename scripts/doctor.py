@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Health check for the thetaedge-skill (thetix) installation.
+Health check for the thetix-skill (thetix) installation.
 
 Verifies skill files, credentials, API connectivity, and permissions.
 
@@ -150,7 +150,7 @@ def check_api_key_format(target: str) -> CheckResult:
         return CheckResult(name, "pass", msg)
     return CheckResult(
         name, "warn", msg,
-        "Get a key at Profile > API Keys on ThetaEdge",
+        "Get a key at Profile > API Keys on Thetix",
     )
 
 

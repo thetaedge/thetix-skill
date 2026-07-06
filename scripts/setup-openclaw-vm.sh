@@ -165,17 +165,17 @@ configure_openclaw() {
 }
 
 # --------------------------------------------------------------------------
-# Step 8: Clone thetaedge-skill
+# Step 8: Clone thetix-skill
 # --------------------------------------------------------------------------
 
-clone_thetaedge_skill() {
-    info "Cloning thetaedge-skill..."
+clone_thetix_skill() {
+    info "Cloning thetix-skill..."
 
-    local repo="git@github.com:thetaedge/thetaedge-skill.git"
-    local dest="$HOME/projects/thetaedge-skill"
+    local repo="git@github.com:thetaedge/thetix-skill.git"
+    local dest="$HOME/projects/thetix-skill"
 
     if [ -d "$dest" ]; then
-        info "thetaedge-skill already cloned at $dest, pulling latest..."
+        info "thetix-skill already cloned at $dest, pulling latest..."
         git -C "$dest" pull
         return
     fi
@@ -208,7 +208,7 @@ clone_thetaedge_skill() {
 
     mkdir -p "$HOME/projects"
     git clone "$repo" "$dest"
-    info "Cloned thetaedge-skill to $dest"
+    info "Cloned thetix-skill to $dest"
 }
 
 # --------------------------------------------------------------------------
@@ -218,7 +218,7 @@ clone_thetaedge_skill() {
 register_skill() {
     info "Registering thetix skill with OpenClaw..."
 
-    local skill_dir="$HOME/projects/thetaedge-skill"
+    local skill_dir="$HOME/projects/thetix-skill"
     local installer="$skill_dir/scripts/install-thetix-skill.sh"
 
     if [ ! -f "$installer" ]; then
@@ -261,7 +261,7 @@ print_summary() {
     echo "Paths:"
     echo "  OpenClaw config: ~/.openclaw/"
     echo "  API key file:    ~/.openclaw/.env"
-    echo "  Project:         ~/projects/thetaedge-skill/"
+    echo "  Project:         ~/projects/thetix-skill/"
     echo ""
 
     echo "Next steps:"
@@ -290,7 +290,7 @@ main() {
     echo "  - Configure SSH and firewall"
     echo "  - Install Node.js 22, OpenClaw, Claude Code"
     echo "  - Configure OpenClaw with your API key"
-    echo "  - Clone thetaedge-skill and register the thetix skill"
+    echo "  - Clone thetix-skill and register the thetix skill"
     echo ""
     read -rp "Continue? [Y/n] " answer
     if [[ "$answer" =~ ^[Nn]$ ]]; then
@@ -306,7 +306,7 @@ main() {
     install_openclaw
     install_claude_code
     configure_openclaw
-    clone_thetaedge_skill
+    clone_thetix_skill
     register_skill
     print_summary
 }

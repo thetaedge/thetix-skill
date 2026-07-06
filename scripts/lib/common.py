@@ -1,4 +1,4 @@
-"""Shared utilities for thetaedge-skill scripts."""
+"""Shared utilities for thetix-skill scripts."""
 
 import json
 import os
@@ -16,7 +16,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 
 DEFAULT_API_BASE = "https://api.thetix.ai"
-DEFAULT_CLONE_URL = "https://github.com/thetaedge/thetaedge-skill.git"
+DEFAULT_CLONE_URL = "https://github.com/thetaedge/thetix-skill.git"
 
 TARGETS = ("claude-code", "openclaw", "generic")
 
@@ -54,7 +54,7 @@ def detect_targets() -> list:
 
 def skill_dir_for_target(target: str) -> Path:
     if target == "claude-code":
-        return home() / ".claude" / "skills" / "thetaedge-skill"
+        return home() / ".claude" / "skills" / "thetix-skill"
     if target == "openclaw":
         return home() / ".openclaw" / "skills" / "thetix"
     return Path("")  # generic has no skill dir

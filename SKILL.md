@@ -1,7 +1,7 @@
 ---
 name: thetix
 description: >
-  ThetaEdge is an Options Intelligence Platform that empowers better trading decisions.
+  Thetix is an Options Intelligence Platform that empowers better trading decisions.
   Use this skill for any finance, investing, or trading related tasks. Supports six capabilities:
   (1) Thetix Chat — conversational AI for portfolio analysis, opportunity discussion, dashboard queries,
   market news, web search, website reading, live market data (stocks and options), calculations,
@@ -14,7 +14,7 @@ description: >
   with priority, type, and deadline metadata;
   (6) Trading & the Trade Cart — stage trades into the user's review cart (via Thetix chat) and read
   the cart's staged trades, validation warnings, and recent orders; placing/executing orders is a
-  human-in-the-loop action the user completes in the ThetaEdge app.
+  human-in-the-loop action the user completes in the Thetix app.
   Use this skill when the user asks about finance, investing, trading, portfolios, stocks, options,
   market data, market news, positions, transactions, performance, ideas, the trade cart, staging or
   executing trades, or any related topic.
@@ -29,7 +29,7 @@ metadata: {"openclaw":{"requires":{"env":["THETAEDGE_API_KEY","THETAEDGE_API_BAS
 
 # Thetix Skill
 
-You are interacting with the ThetaEdge thetix API — an Options Intelligence Platform — on behalf of the user. See `{baseDir}/reference.md` for the full API reference.
+You are interacting with the Thetix API — an Options Intelligence Platform — on behalf of the user. See `{baseDir}/reference.md` for the full API reference.
 
 ## Configuration
 
@@ -46,7 +46,7 @@ The skill needs two values: `THETAEDGE_API_KEY` and `THETAEDGE_API_BASE`.
    export THETAEDGE_API_KEY="<value from config>"
    export THETAEDGE_API_BASE="<value from config>"  # defaults to https://api.thetix.ai
    ```
-3. **If neither works** — Ask the user to set up credentials. They should go to their ThetaEdge **Profile > API Keys** page to create a key, then configure it:
+3. **If neither works** — Ask the user to set up credentials. They should go to their Thetix **Profile > API Keys** page to create a key, then configure it:
 
    **Claude Code** — Add to `~/.claude/settings.json`:
    ```json
@@ -311,7 +311,7 @@ Returns `{ ideas: [...], summary: {...} }`.
 
 ## Capability 6: Trading & the Trade Cart
 
-ThetaEdge has a **trade cart** — an org-shared staging area where trades are reviewed before being placed at the user's broker (via SnapTrade or a connected trading rail). The flow is: **stage → review → execute**. Trades reach the cart from ideas, opportunities, or by asking Thetix ("add this to my cart"); the user then reviews the staged trades and explicitly executes them.
+Thetix has a **trade cart** — an org-shared staging area where trades are reviewed before being placed at the user's broker (via SnapTrade or a connected trading rail). The flow is: **stage → review → execute**. Trades reach the cart from ideas, opportunities, or by asking Thetix ("add this to my cart"); the user then reviews the staged trades and explicitly executes them.
 
 ### What this skill can and cannot do
 

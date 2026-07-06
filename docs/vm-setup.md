@@ -1,6 +1,6 @@
 # OpenClaw VM Setup Guide
 
-This guide walks through setting up a secure, isolated VirtualBox VM to run OpenClaw and Claude Code with the thetaedge-skill thetix skill.
+This guide walks through setting up a secure, isolated VirtualBox VM to run OpenClaw and Claude Code with the thetix-skill thetix skill.
 
 ## Overview
 
@@ -124,7 +124,7 @@ The script will:
 5. Install OpenClaw
 6. Install Claude Code
 7. Prompt you for your Anthropic API key (stored securely in `~/.openclaw/.env`)
-8. Clone `thetaedge-skill` from GitHub via SSH
+8. Clone `thetix-skill` from GitHub via SSH
 9. Install the thetix skill into `~/.openclaw/skills/` and configure credentials in `~/.openclaw/openclaw.json`
 
 ---
@@ -162,13 +162,13 @@ echo 'ANTHROPIC_API_KEY=sk-your-new-key' > ~/.openclaw/.env
 chmod 600 ~/.openclaw/.env
 ```
 
-### Update ThetaEdge Credentials
+### Update Thetix Credentials
 
-ThetaEdge credentials are stored in `~/.openclaw/openclaw.json`. To update them, either re-run the installer or edit the file directly:
+Thetix credentials are stored in `~/.openclaw/openclaw.json`. To update them, either re-run the installer or edit the file directly:
 
 ```bash
 # Re-run the installer (will prompt for new credentials)
-bash ~/projects/thetaedge-skill/scripts/install-thetix-skill.sh
+bash ~/projects/thetix-skill/scripts/install-thetix-skill.sh
 
 # Or edit directly
 nano ~/.openclaw/openclaw.json
@@ -180,10 +180,10 @@ If you're not using the VM setup script, you can install the thetix skill direct
 
 ```bash
 # Clone the repo
-git clone git@github.com:thetaedge/thetaedge-skill.git ~/projects/thetaedge-skill
+git clone git@github.com:thetaedge/thetix-skill.git ~/projects/thetix-skill
 
 # Run the installer
-bash ~/projects/thetaedge-skill/scripts/install-thetix-skill.sh
+bash ~/projects/thetix-skill/scripts/install-thetix-skill.sh
 ```
 
 The installer symlinks into `~/.openclaw/skills/thetix` and writes credentials to `~/.openclaw/openclaw.json`.
@@ -202,7 +202,7 @@ The installer symlinks into `~/.openclaw/skills/thetix` and writes credentials t
 | **Guest Additions** | Not installed — no host integration drivers |
 | **SSH keys** | Agent forwarding only — private keys never leave the host |
 | **API key** | Stored in `~/.openclaw/.env` with mode 600, entered interactively (not in shell history) |
-| **ThetaEdge key** | Stored in `~/.openclaw/openclaw.json` with mode 600, entered interactively |
+| **Thetix key** | Stored in `~/.openclaw/openclaw.json` with mode 600, entered interactively |
 
 ---
 
@@ -237,7 +237,7 @@ VBoxManage snapshot "VM-NAME" list
 ssh -A -p 2222 openclaw@localhost
 
 # Inside the VM: start working
-cd ~/projects/thetaedge-skill
+cd ~/projects/thetix-skill
 claude
 ```
 

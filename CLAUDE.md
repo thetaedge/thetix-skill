@@ -1,10 +1,10 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code when working on the thetaedge-skill project.
+This file provides guidance to Claude Code when working on the thetix-skill project.
 
 ## Project Purpose
 
-This project defines an OpenClaw/Claude Code skill called **thetix** that enables AI agents to interact with ThetaEdge's thetix API. The skill covers six capabilities: thetix chat, cards/boards, opportunities (covered calls, cash-secured puts), accounts, ideas, and trading (the trade cart). Trading runs through Thetix chat's command action-loop (which accepts API-key auth): the skill reads the cart via `GET /api/cart`, then stages, executes, removes, and clears trades by sending natural language ("add this to my cart", "execute", etc.) to `POST /api/thetix-chats/process`. The flow is stage → review → execute across separate turns; execution places real broker orders, so it requires explicit user confirmation after review. The cart REST mutation endpoints (`POST /api/cart/execute`, etc.) are session-only and back the UI, not the skill.
+This project defines an OpenClaw/Claude Code skill called **thetix** that enables AI agents to interact with the Thetix API. The skill covers six capabilities: thetix chat, cards/boards, opportunities (covered calls, cash-secured puts), accounts, ideas, and trading (the trade cart). Trading runs through Thetix chat's command action-loop (which accepts API-key auth): the skill reads the cart via `GET /api/cart`, then stages, executes, removes, and clears trades by sending natural language ("add this to my cart", "execute", etc.) to `POST /api/thetix-chats/process`. The flow is stage → review → execute across separate turns; execution places real broker orders, so it requires explicit user confirmation after review. The cart REST mutation endpoints (`POST /api/cart/execute`, etc.) are session-only and back the UI, not the skill.
 
 ## Skill File Format
 
@@ -17,7 +17,7 @@ The skill is defined in `SKILL.md` using the AgentSkills specification:
   - `allowed-tools` — Tools the skill can use when invoked
 - **Markdown body** — Instructions the agent follows when the skill is active
 
-## Key ThetaEdge API Endpoints
+## Key Thetix API Endpoints
 
 The skill interacts with these API groups (see `reference.md` for full details):
 
@@ -52,7 +52,7 @@ The `scripts/` directory contains cross-platform and platform-specific helpers:
 
 ## Related Projects
 
-- **ironguard-web** — The ThetaEdge webapp containing the server-side API implementation
+- **ironguard-web** — The Thetix webapp containing the server-side API implementation
   - Server routes: `server/main.py`
   - Card handlers: `server/modules/thetix_cards.py`
   - Chat handlers: `server/modules/thetix_chats.py`

@@ -1,6 +1,6 @@
 # Thetix API Reference
 
-Detailed endpoint reference for the ThetaEdge thetix API.
+Detailed endpoint reference for the Thetix API.
 
 ## Authentication
 

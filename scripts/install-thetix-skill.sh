@@ -30,7 +30,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SKILL_SOURCE="$(cd "$SCRIPT_DIR/.." && pwd)"
 
 if [ ! -f "$SKILL_SOURCE/SKILL.md" ]; then
-    error "SKILL.md not found in $SKILL_SOURCE. Run this script from the thetaedge-skill repo."
+    error "SKILL.md not found in $SKILL_SOURCE. Run this script from the thetix-skill repo."
 fi
 
 info "Skill source: $SKILL_SOURCE"
@@ -54,14 +54,14 @@ info "Symlink created."
 
 OPENCLAW_CONFIG="$HOME/.openclaw/openclaw.json"
 
-info "Configuring ThetaEdge credentials..."
+info "Configuring Thetix credentials..."
 
 # Prompt for API base URL
-read -rp "ThetaEdge API base URL [http://localhost:3200]: " api_base
+read -rp "Thetix API base URL [http://localhost:3200]: " api_base
 api_base="${api_base:-http://localhost:3200}"
 
 # Prompt for API key (hidden input)
-echo "Enter your ThetaEdge API key (input is hidden):"
+echo "Enter your Thetix API key (input is hidden):"
 read -rs api_key
 echo ""
 

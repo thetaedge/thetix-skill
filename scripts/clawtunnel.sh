@@ -4,7 +4,7 @@
 #
 # Usage: ./clawtunnel.sh
 #   -L: Forward VM's OpenClaw dashboard to host at http://localhost:18789
-#   -R: Expose host's ThetaEdge API to VM at localhost:3200
+#   -R: Expose host's Thetix API to VM at localhost:3200
 #   Press Ctrl+C to close the tunnel.
 
 set -euo pipefail
@@ -17,7 +17,7 @@ API_PORT=3200
 
 echo "Opening tunnels to OpenClaw VM..."
 echo "  Dashboard (local):  http://localhost:$DASHBOARD_PORT"
-echo "  ThetaEdge API (remote): localhost:$API_PORT → host:$API_PORT"
+echo "  Thetix API (remote): localhost:$API_PORT → host:$API_PORT"
 echo "  Press Ctrl+C to close."
 echo ""
 

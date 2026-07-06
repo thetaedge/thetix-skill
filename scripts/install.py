@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Cross-platform installer for the thetaedge-skill (thetix) skill.
+Cross-platform installer for the thetix-skill (thetix) skill.
 
 Supports Claude Code, OpenClaw, and generic agent configurations
 on Windows, macOS, and Linux.
@@ -50,7 +50,7 @@ def parse_args() -> argparse.Namespace:
         default="auto",
         help="Agent platform to install for (default: auto-detect)",
     )
-    p.add_argument("--api-key", help="ThetaEdge API key (prompted if omitted)")
+    p.add_argument("--api-key", help="Thetix API key (prompted if omitted)")
     p.add_argument("--api-base", default=DEFAULT_API_BASE, help=f"API base URL (default: {DEFAULT_API_BASE})")
     p.add_argument("--update", action="store_true", help="Update an existing installation")
     p.add_argument("--non-interactive", action="store_true", help="Skip all prompts")
@@ -186,7 +186,7 @@ def prompt_credentials(args: argparse.Namespace, targets: list) -> tuple:
             if answer in ("", "y", "yes"):
                 return "", api_base  # empty key = skip credential writing
             print()
-        api_key = getpass.getpass("ThetaEdge API key (input is hidden): ")
+        api_key = getpass.getpass("Thetix API key (input is hidden): ")
 
     if not api_key:
         if args.non_interactive and existing_key:

@@ -1,10 +1,10 @@
-# thetaedge-skill
+# thetix-skill
 
-ThetaEdge Skill for Claude Code and OpenClaw — enabling AI agents to interact with **thetix**, ThetaEdge's options intelligence assistant.
+Thetix Skill for Claude Code and OpenClaw — enabling AI agents to interact with **Thetix**, the options intelligence platform by ThetaEdge.
 
-## What is ThetaEdge?
+## What is Thetix?
 
-ThetaEdge is an Options Intelligence Platform. Its AI assistant, **thetix**, computes structured answers from real data — portfolio analysis, opportunity screening, covered call and cash-secured put calculations, and conversational intelligence about your positions.
+Thetix is an Options Intelligence Platform by ThetaEdge. It computes structured answers from real data — portfolio analysis, opportunity screening, covered call and cash-secured put calculations, and conversational intelligence about your positions.
 
 This skill exposes six thetix capabilities to AI agents:
 
@@ -13,13 +13,13 @@ This skill exposes six thetix capabilities to AI agents:
 3. **Opportunities** — Covered call and cash-secured put screening, calculation, and analysis
 4. **Accounts** — List user brokerage accounts
 5. **Ideas** — AI-generated trading ideas from daily and onboarding reports
-6. **Trading & the Trade Cart** — Read the user's trade cart and stage trades for review (via chat). Placing/executing orders is a human-in-the-loop action completed in the ThetaEdge app — the skill cannot execute trades.
+6. **Trading & the Trade Cart** — Read the user's trade cart and stage trades for review (via chat). Placing/executing orders is a human-in-the-loop action completed in the Thetix app — the skill cannot execute trades.
 
 ## Getting Started
 
 ### 1. Generate an API Key
 
-1. Log in to [ThetaEdge](https://app.thetaedge.com)
+1. Log in to [Thetix](https://thetix.ai)
 2. Go to **Profile > API Keys**
 3. Click **Create Key**, give it a name (e.g., "Claude Code"), and click create
 4. Copy the key immediately — it is only shown once
@@ -29,8 +29,8 @@ This skill exposes six thetix capabilities to AI agents:
 Requires Python 3.7+ and git. Works on Windows, macOS, and Linux.
 
 ```bash
-git clone https://github.com/thetaedge/thetaedge-skill.git
-cd thetaedge-skill
+git clone https://github.com/thetaedge/thetix-skill.git
+cd thetix-skill
 python3 scripts/install.py
 ```
 
@@ -57,7 +57,7 @@ If you prefer to install without the script:
 Clone into your personal skills directory:
 
 ```bash
-git clone https://github.com/thetaedge/thetaedge-skill.git ~/.claude/skills/thetaedge-skill
+git clone https://github.com/thetaedge/thetix-skill.git ~/.claude/skills/thetix-skill
 ```
 
 Add your API key to `~/.claude/settings.json`:
@@ -73,8 +73,8 @@ Add your API key to `~/.claude/settings.json`:
 ### OpenClaw
 
 ```bash
-git clone https://github.com/thetaedge/thetaedge-skill.git
-cd thetaedge-skill && ./scripts/install-thetix-skill.sh
+git clone https://github.com/thetaedge/thetix-skill.git
+cd thetix-skill && ./scripts/install-thetix-skill.sh
 ```
 
 ## Development
@@ -84,7 +84,7 @@ This project defines a skill following the AgentSkills specification shared by C
 ### Project Structure
 
 ```
-thetaedge-skill/
+thetix-skill/
 ├── SKILL.md           # Main skill definition (frontmatter + instructions)
 ├── reference.md       # Detailed API reference for thetix endpoints
 ├── CLAUDE.md          # Dev guide for working on this project
@@ -102,5 +102,5 @@ thetaedge-skill/
 ### Key Files
 
 - **`SKILL.md`** — The skill definition that agents consume
-- **`reference.md`** — API endpoint documentation extracted from the ThetaEdge webapp
+- **`reference.md`** — API endpoint documentation extracted from the Thetix webapp
 - **`CLAUDE.md`** — Guidelines for developing and maintaining this skill
